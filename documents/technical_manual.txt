@@ -1,0 +1,26 @@
+ABC Technologies - Technical Manual
+=====================================
+
+File Upload Troubleshooting:
+If the application crashes during file upload, follow these steps:
+1. Ensure the uploaded file size is under the 10 MB limit.
+2. Verify the file format is supported (PDF, DOCX, XLSX, CSV, PNG, JPG).
+3. Clear the browser cache and try uploading again.
+4. If the issue persists, disable browser extensions and retry.
+5. Check your internet connection stability during the upload process.
+
+Common Application Errors:
+- Error 500: Internal server error. Try refreshing the page. If it persists, contact Technical Support.
+- Error 403: Access denied. Verify your account permissions and subscription status.
+- Error 408: Request timeout. Check your internet connection and try again.
+
+Installation Guide:
+1. Download the installer from the ABC Technologies portal.
+2. Run the installer with administrator privileges.
+3. Follow the on-screen setup wizard to complete installation.
+4. Launch the application and log in with your registered credentials.
+
+Configuration Settings:
+- Maximum upload file size: 10 MB (configurable by Enterprise plan administrators).
+- Session timeout: 30 minutes of inactivity.
+- Supported browsers: Chrome, Firefox, Edge, Safari (latest two versions).

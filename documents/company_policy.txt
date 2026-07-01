@@ -1,0 +1,26 @@
+ABC Technologies - Company Policy Document
+==========================================
+
+Refund Policy:
+Refunds for annual subscriptions are allowed if requested within 30 days of purchase.
+All refund requests require supervisor approval before processing.
+Refunds are processed within 5-7 business days after approval.
+Partial refunds are available for monthly subscriptions cancelled mid-cycle.
+
+Cancellation Policy:
+Subscription cancellations can be requested at any time through the account settings or by contacting support.
+All cancellation requests require supervisor approval.
+Upon cancellation, the customer retains access until the end of the current billing period.
+
+Account Closure:
+Customers may request full account closure by contacting the support team.
+Account closure requests require supervisor approval and a 14-day cooling-off period.
+All data will be permanently deleted 30 days after account closure is confirmed.
+
+Escalation Policy:
+Requests for escalation to management require supervisor review.
+Compensation requests must be reviewed and approved by a supervisor before any credits are issued.
+
+Data Privacy:
+ABC Technologies complies with GDPR and industry-standard data protection regulations.
+Customer data is encrypted at rest and in transit.

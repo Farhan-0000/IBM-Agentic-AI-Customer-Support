@@ -1,0 +1,22 @@
+ABC Technologies - Pricing Guide
+=================================
+
+ABC Technologies software is available in three pricing plans:
+
+Starter Plan:
+- Price: $29 per month (billed monthly) or $290 per year (billed annually)
+- Includes: Up to 5 users, 10 GB storage, email support, basic reporting
+- Best for: Small teams and startups
+
+Professional Plan:
+- Price: $99 per month (billed monthly) or $990 per year (billed annually)
+- Includes: Up to 25 users, 100 GB storage, priority email and chat support, advanced reporting, API access
+- Best for: Growing businesses
+
+Enterprise Plan:
+- Price: Custom pricing (contact sales)
+- Includes: Unlimited users, unlimited storage, dedicated account manager, 24/7 phone support, custom integrations, SLA guarantee
+- Best for: Large organizations with custom requirements
+
+All plans include a 14-day free trial with no credit card required.
+Annual subscriptions receive a two-month discount compared to monthly billing.
